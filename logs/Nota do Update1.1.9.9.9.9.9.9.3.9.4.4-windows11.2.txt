@@ -1,0 +1,6 @@
+UPDATE 1.1.9.9.9.9.9.9.3.9.4.4-windows11.2
+-Consertado Flucos tem Medo do jogador se tiver apenas a conquista do Diego traído agora
+-Sistema de Asas Consertado e agora mudado para usar Dash como impulso e não mais o agachado apenas servindo para da queda lenta
+-Arrumado tela do capacete do caçador de whites
+-Arrumado textura bugada de Diego agora apenas ficando serio e com a textura padrão sem perna robótica
+-1 nova senha para acessar o mod

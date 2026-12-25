@@ -1,0 +1,8 @@
+UPDATE 1.1.9.9.9.9.9.9.2.1
+-Corrigindo Bug do Dash
+-Montaria de Quetzo Crispr Podendo Subir blocos tranquilamente e descer
+-Anjo Crispr atacando se não tiver fé suficiente corretamente
+-Anjo Crispr Velocidade Aumentada para 0,7(muda apenas se ele estiver ralando no chão)
+-Quetzo Crispr tem uma chance menor de fazer barulho
+-Arrumado lança de tubarão organica como se fosse uma lança fabricada
+-Nome de "Quetzo Crisp" para Quetzo Crispr

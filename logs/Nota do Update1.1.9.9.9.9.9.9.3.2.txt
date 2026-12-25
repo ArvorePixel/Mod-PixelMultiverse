@@ -1,0 +1,6 @@
+UPDATE 1.1.9.9.9.9.9.9.3.2
+-1 nova entidade
+-Arrumado Trap d'agua de null
+-Novas coisas que null pode fazer e melhorados algumas
+-Null pode fazer 7 novas coisas
+-Barata Crispr Mini pode crescer e virar uma barata crispr adulta

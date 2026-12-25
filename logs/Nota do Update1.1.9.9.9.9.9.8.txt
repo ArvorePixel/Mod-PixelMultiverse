@@ -1,0 +1,40 @@
+UPDATE 1.1.9.9.9.9.9.8
+-nova textura para eletrolise chumbo ferro e modelo
+- 12 novos intens
+- 1 novo mob
+-adicionado variante do fio de cobre conectando se a lateral e para frente funcionando de outros lados
+-fio de cobre não leva 15 de energia eletrica(redstone) por apenas estar no mundo
+-mudança o fogo das bota tps não sai mais do ponto 0 0 0 do player saindo no fim da bota
+-aumentado o dano da durabilidade da  bota tps quando usado o propulsão de 1 para 10 agora tirando do intem
+-bota tps tem um cooldown de 5 segundos agora usando a propulsão
+-Quando equipado a bota tps muda o atributo de queda segura para 2
+-adicionado 1 nova conquista
+-adicionado 2 novos mobs(1 secreto)
+-human crisp pode da geração de 1 em 10 agora com lança de tubarão
+-human crisp com flecha dano passou de 5 para 4
+-sal agora da 2 de saturação
+-Bota tps deixa imortal por apenas 0,5 segundos
+-Particulas que saiem da bota tps seguem a direção do player onde olha
+-Segurar bloco de minerio de uranio ou uranio bruto bloco sem roupa anti-radiação vão te dar efeito de radiação
+-Uranio passou a ser 50% mais raro de  6 para 3 em chances de geração media
+-Tps diego possui reação quando leva dano de baixo 'd agua
+-Eletrolise texturas corretas para variantes
+-Resolvido lança tubarão crafitavel durabilidade com nova mecanica de desgate
+-Modelo da lança sendo comprido agora o cabo
+-Novo Bloco com dinamica de 50%
+-A lança tem probabilidade de 40% de ter danos a cada usou
+-Human crisp tem probabilidade de 1 em 20 de dropar 1 graveto crisp
+-Human crisp possui uma nova variavel Qi sendo de 1 ate 200
+-Human Crisp Dependendo do seu Qi muda sua agressividade com sua propia raça e os animais em volta
+-Adicionado dano espesifico por radiação
+-Adicionado Mecanica de tempo com tábuas de madeira
+-Bota Tps aumentou para mais de 10+ blocos sem dano de queda de altura
+-Bota Tps possui 3 pontos de proteção agora
+-Adicionado dano espesifico por Mercúrialismo
+-Removido a chance de poder recuperar a lança jogando em blocos por motivos de bugs
+-Novos efeitos para mão do white Soco e Pulo
+-Bloco de uranio sendo destruido de 90 ticks foi para 1200 de radiação
+-bloco de uranio bruto da efeito de radiação a ser destruido agora
+-white agora da spawn como criatura não precisa mais de 13 de luz no ambiente
+-Pet do white verdadeiro agora é uma criatura
+-2 Novos bugs no bug update :)

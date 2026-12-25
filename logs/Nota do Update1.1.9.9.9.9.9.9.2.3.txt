@@ -1,0 +1,4 @@
+UPDATE 1.1.9.9.9.9.9.9.2.3
+-Cinabrio altura de geração é agora de 0 a 200
+-Troca de cinabrio com villager profissão toolsmith
+-*Entidade Secreta infectada por ele pode da spawn*

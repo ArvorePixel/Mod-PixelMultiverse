@@ -1,0 +1,50 @@
+UPDATE 1.1.9.9.9.9.9.9.3
+- 6 Novas Entidades
+- 20 Novos intens(varios secretos ou sem função alem de conquista)
+- 3 Novo Boss
+- 2 Novas Estrutura(1Sendo de 1 ataque então não importa tanto)
+- 6 Novas Conquista
+- 9 Novos Craftings
+- 1 Novo Comando
+-Punho de White com Animação
+-Katana Sangrenta de 30 para 60 de dano
+-Punho de White de 10 para 20 de dano
+-Fluco Não pode da spawn naturalmente no espaco naturalmente
+- 2 Nova Habilidade do Punho de White
+- Bug morrer depois de usar bota tps ou Punho de white e definicição de queda segura apenas vão ocorrer no survival
+-Resolvido Bug da Troca sobre uranio de White
+-Renomado "Asas" "para Peitoral de Asas do Anjo Crispr"
+-Corrigido Bloco de fluorita com nome errado
+-Bloco de Minerios do mod podem voltar a ser minerios separados
+-Crafitavel bloco de bauxita 
+-Picareta Crispr tem eficiencia Igual de Diamante
+-Agora Picareta Crispr é nivel Diamante em requerimento de quebrar blocos
+-Adicinado função Para o intem Reza possivel ser obtido por comando
+-Devolver o Pet do White Verdadeiro para White tem uma pequena chance de entregar o Diamante Vermelho
+-Trocas com o White apenas funciona se gui estiver aberta nas trocas dele
+-Corrigido Nome da Conquista de White Trocas
+-Corrigdo Conquista Katana Tps Sangrenta
+-White Buscara Vingaça se voce entregar para ele seu pet morto
+-White possui 2 novos ataques no modo normal
+-Flucos so podem da Spawn com iluminação abaixo de 5
+-Yuki Mori Tem sistema de Spawn Criatura e Peso de 5
+-Barata Crispr Foca em Yuki Mori
+-Barata Crispr Move-se para interiores
+-Troca Pet do White funciona corretamente
+-Mudança no Icone do Pet do White Devolvido Conquista
+-Pet Do White Tanto Verdadeiro como normal Ganharam 5 animações e costumizações
+-Pet Do white Tanto Verdadeiro como normal tem um cantinho para relaxar como novo bloco
+-Com a Conquista do Null ativada voce pode pegar as coisas relacionadas a ele sem problemas
+-Sistema de Null Interrese Atualizado
+-Punho de White Sistema Mudado ao continuar mudando mesmo no limite ele dara a volta nas habilidades para evitar morte pelo nova habilidade não descubra isso sozinho;)
+-Novas Mecanicas de jogo sendo sendo a caça!;)
+-White Perseg. de 16 blocos para 64 agora
+-White não é mais empurrado por fluidos
+-Machado Crispr Contorna bug de quebrar blocos com machado lento(ISSO NÃO FUI EUUUUUUU)
+-Bug de morte ou imortal por mão do white e bota RESOLVIDOS DE VERDADE trocando por poção o efeito
+-Coruja Crispr da spawn com chance de -2 blocos do eixo x,z em seu teleporte
+-Lança Organica Crispr Cozida com seu nome certo
+-Barata Crispr Tem 1 nova mec.
+-Adicionado som quando white come 1 uranio em sua troca
+-Barata Crispr escala parede igual aranhas
+-Correção de nome da gui de troca do white

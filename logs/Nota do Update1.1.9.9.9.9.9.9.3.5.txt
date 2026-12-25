@@ -1,0 +1,10 @@
+UPDATE 1.1.9.9.9.9.9.9.3.5
+-Barata Crispr Mini probabilidade de virar adulta dificultada em dobro
+-Aumentado raridade de spawn de BarataCrisprmini para o dobro
+-Barata Crispr Spawn apenas com escuridão total
+-Barata Crispr Mini pode ficar envenenada pelo tempo
+-Barata Crispr Pode da Spawn em todos os biomas menos the end the void e dimensão anjo
+-Coruja Pode da spawn em todos os biomas menos The End The Void e dimensão anjo
+-Entrando na Backrooms sera teleportado para coordenadas mais bem definidas
+-Aumentado Raridade de entrar nas backrooms de 5 para 20 x4 mais raro
+-Resolvido Localizador de Prime mostrar proximidade incorreta

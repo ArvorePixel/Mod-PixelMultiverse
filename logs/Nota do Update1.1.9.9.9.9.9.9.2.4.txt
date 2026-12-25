@@ -1,0 +1,8 @@
+UPDATE 1.1.9.9.9.9.9.9.2.4
+- Ferreiro de armas troca pirita por esmeraldas
+-Carne Crispr bufada com sal saturação de 4 a 8
+-Mosquito passou de ser um ambiente para criatura na geração de entidade
+-Mosquito peso de geração caio para 3
+-Fluco Ataque de 10 para 5
+-Possivel ser obtedio Oxido de Mercurio Vermelho
+-Anjo Crispr fala algo no chat quando é invocado pelo player

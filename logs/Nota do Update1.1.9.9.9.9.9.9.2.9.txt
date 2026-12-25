@@ -1,0 +1,4 @@
+UPDATE 1.1.9.9.9.9.9.9.2.9
+-Yuki Mori Despawna
+-Probabilidade de anjo falar sua nova fala aumentada
+-Nada do micro update de correção foi testado ;-)

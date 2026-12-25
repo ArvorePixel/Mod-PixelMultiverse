@@ -1,0 +1,4 @@
+UPDATE 1.1.9.9.9.9.9.9.2.7
+-Adicionado 1 Disco temporario por diversão
+-Yuki Mori Peso Spawn para 1
+-Fala de Anjo Crispr corrigido para evitar spam eterno

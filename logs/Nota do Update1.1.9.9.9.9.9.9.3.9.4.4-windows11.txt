@@ -1,0 +1,7 @@
+UPDATE 1.1.9.9.9.9.9.9.3.9.4.4-windows11
+-Novos Bugs de Transferência para o novo notebook
+-Versão do mod atualizada para 26.1 do minecraft daqui para frente
+-Katana Sangrenta Do Vazio Atualizado cor de raridade e tendo efeito contra Pessoa Null
+-Pessoa Null pode levar dano corpo a corpo porem é quase inútil
+-Katana Sangrenta do Vazio dano de 100 Para 1.618
+-Espaço teve que ser removido é agora é um nova dimensão que não foi configurado nada

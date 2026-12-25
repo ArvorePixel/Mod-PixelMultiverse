@@ -1,0 +1,8 @@
+UPDATE 1.1.9.9.9.9.9.9.3.9.4.4-windows11.1
+-Item Caos nome mudado para Pintura do Caos
+-Pintura do Caos sendo crafitavel
+-Expandido o vermelho da tela do caçador de whites do seu capacete porém, com um erro de posição
+-1 Nova senha
+-Fragmentos de Null Fake causam efeitos como Darkness e dano ocasionalmente a quem tem eles
+-Arrumado Coruja CRISPR não solta mais TNT e explode o local como antes
+-Flucos Não correm mais de HC se o player tiver segurando comida deles por perto ou ataca o pet do White o jogador ou o diego agora eles tem receio do jogador se ele tiver matado diego permanetimente fazendo eles correrem, ou terem medo de serem pegos que nem animais

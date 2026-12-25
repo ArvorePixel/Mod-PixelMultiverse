@@ -1,0 +1,6 @@
+UPDATE 1.1.9.9.9.9.9.9.3.9.1
+-Quetzalcoatlus Crispr Voador DELETADO PARA SEMPRE(to bricando MAS MERECE)
+-Quetzalcoatlus Crispr Voador não spawnar mais apenas o caminhante
+-Coruja Cripsr Tambem foi incluido para não spawnar se desativar crisprs foi ativado
+-Regra de jogo Desativar Crisprs Foi movida para Mobs em categoria
+-Logo tipo do mod Mudada

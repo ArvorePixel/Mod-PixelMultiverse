@@ -1,0 +1,5 @@
+UPDATE 1.1.9.9.9.9.9.9.3.9.3
+-Clicando em um Bloco Cilindro tira o gás voltando a ser apenas um cilindro vazio
+-Craft Corrigido da fornalha devolvendo a garrafa âmbar
+-Craft corrigido da fornalha destiladora mudando alguns craftings de zinco 
+-Novo Crafting de zinco com fornalha destiladora
